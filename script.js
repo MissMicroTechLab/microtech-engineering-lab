@@ -1,11 +1,17 @@
-// IMPORTANT: Add your email address below before publishing.
-// Optional: add your WhatsApp number in international format without + or spaces.
-// Example Pakistan format: 923001234567
+// Contact details used by the enquiry form.
+// WhatsApp number must be in international format, digits only (Pakistan example: 923001234567).
+// A local number starting with 0 (e.g. 03144237767) is converted automatically.
 const CONTACT_EMAIL = "missmicrolab@gmail.com";
 const WHATSAPP_NUMBER = "03144237767";
 
+function waNumber(raw) {
+  const digits = String(raw || "").replace(/\D/g, "");
+  return digits.startsWith("0") ? "92" + digits.slice(1) : digits;
+}
+
 document.getElementById("year").textContent = new Date().getFullYear();
 
+/* ---------- mobile navigation ---------- */
 const menuToggle = document.getElementById("menuToggle");
 const mainNav = document.getElementById("mainNav");
 menuToggle.addEventListener("click", () => {
@@ -17,6 +23,7 @@ mainNav.querySelectorAll("a").forEach(link => link.addEventListener("click", () 
   menuToggle.setAttribute("aria-expanded", "false");
 }));
 
+/* ---------- project filters ---------- */
 document.querySelectorAll(".filter").forEach(button => {
   button.addEventListener("click", () => {
     document.querySelectorAll(".filter").forEach(item => item.classList.remove("active"));
@@ -28,14 +35,13 @@ document.querySelectorAll(".filter").forEach(button => {
   });
 });
 
+/* ---------- pre-fill the enquiry form ---------- */
 document.querySelectorAll(".request-link").forEach(link => {
   link.addEventListener("click", () => {
     const project = link.dataset.project || "";
-    const message = document.getElementById("message");
-    if (project) message.value = `I'm interested in: ${project}. Please share the details and quotation.`;
+    if (project) document.getElementById("message").value = `I'm interested in: ${project}. Please share the details and the cost.`;
   });
 });
-
 document.querySelectorAll("[data-service]").forEach(link => {
   link.addEventListener("click", () => {
     document.getElementById("service").value = link.dataset.service;
@@ -48,12 +54,55 @@ document.getElementById("enquiryForm").addEventListener("submit", event => {
   const service = document.getElementById("service").value;
   const message = document.getElementById("message").value.trim();
   const body = `Name: ${name}\nService: ${service}\nDetails: ${message || "Not provided"}`;
-  if (WHATSAPP_NUMBER) {
-    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(body)}`;
-    window.open(url, "_blank", "noopener");
-  } else if (CONTACT_EMAIL && !CONTACT_EMAIL.includes("YOUR_EMAIL")) {
+  const number = waNumber(WHATSAPP_NUMBER);
+  if (number) {
+    window.open(`https://wa.me/${number}?text=${encodeURIComponent(body)}`, "_blank", "noopener");
+  } else if (CONTACT_EMAIL) {
     window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("MicroTech Engineering Lab enquiry")}&body=${encodeURIComponent(body)}`;
-  } else {
-    alert("Please add your email address or WhatsApp number in script.js before using the enquiry form.");
   }
 });
+
+/* ---------- gallery lightbox ---------- */
+const shots = [...document.querySelectorAll("#gallery .shot")];
+const lb = document.getElementById("lightbox");
+const lbImg = document.getElementById("lbImg");
+const lbCap = document.getElementById("lbCap");
+let current = 0;
+
+function showShot(i) {
+  current = (i + shots.length) % shots.length;
+  const img = shots[current].querySelector("img");
+  const title = shots[current].querySelector("figcaption b").textContent;
+  const tag = shots[current].querySelector("figcaption span").textContent;
+  lbImg.src = img.src;
+  lbImg.alt = img.alt;
+  lbCap.innerHTML = `<b></b> · ${tag}`;
+  lbCap.querySelector("b").textContent = title;
+}
+function openLb(i) { showShot(i); lb.classList.add("open"); document.body.style.overflow = "hidden"; }
+function closeLb() { lb.classList.remove("open"); document.body.style.overflow = ""; }
+
+shots.forEach((shot, i) => shot.addEventListener("click", () => openLb(i)));
+document.getElementById("lbClose").addEventListener("click", closeLb);
+document.getElementById("lbPrev").addEventListener("click", () => showShot(current - 1));
+document.getElementById("lbNext").addEventListener("click", () => showShot(current + 1));
+lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
+document.addEventListener("keydown", e => {
+  if (!lb.classList.contains("open")) return;
+  if (e.key === "Escape") closeLb();
+  if (e.key === "ArrowLeft") showShot(current - 1);
+  if (e.key === "ArrowRight") showShot(current + 1);
+});
+
+/* ---------- reveal on scroll ---------- */
+const revealEls = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add("in"); io.unobserve(entry.target); }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+  revealEls.forEach(el => io.observe(el));
+} else {
+  revealEls.forEach(el => el.classList.add("in"));
+}
