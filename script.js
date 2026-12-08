@@ -62,27 +62,34 @@ document.getElementById("enquiryForm").addEventListener("submit", event => {
   }
 });
 
-/* ---------- gallery lightbox ---------- */
-const shots = [...document.querySelectorAll("#gallery .shot")];
+/* ---------- lightbox (gallery and design samples) ---------- */
 const lb = document.getElementById("lightbox");
 const lbImg = document.getElementById("lbImg");
 const lbCap = document.getElementById("lbCap");
+let group = [];
 let current = 0;
 
 function showShot(i) {
-  current = (i + shots.length) % shots.length;
-  const img = shots[current].querySelector("img");
-  const title = shots[current].querySelector("figcaption b").textContent;
-  const tag = shots[current].querySelector("figcaption span").textContent;
+  current = (i + group.length) % group.length;
+  const el = group[current];
+  const img = el.querySelector("img");
+  const cap = el.querySelector("figcaption");
+  const title = el.dataset.title || (cap ? cap.querySelector("b").textContent : "");
+  const tag = el.dataset.tag || (cap ? cap.querySelector("span").textContent : "");
   lbImg.src = img.src;
   lbImg.alt = img.alt;
-  lbCap.innerHTML = `<b></b> · ${tag}`;
+  lbCap.innerHTML = "<b></b> · " + tag;
   lbCap.querySelector("b").textContent = title;
 }
-function openLb(i) { showShot(i); lb.classList.add("open"); document.body.style.overflow = "hidden"; }
+function openLb(el) {
+  group = [...el.closest("[data-lbgroup]").querySelectorAll(".shot, .zoom")];
+  showShot(group.indexOf(el));
+  lb.classList.add("open");
+  document.body.style.overflow = "hidden";
+}
 function closeLb() { lb.classList.remove("open"); document.body.style.overflow = ""; }
 
-shots.forEach((shot, i) => shot.addEventListener("click", () => openLb(i)));
+document.querySelectorAll(".shot, .zoom").forEach(el => el.addEventListener("click", () => openLb(el)));
 document.getElementById("lbClose").addEventListener("click", closeLb);
 document.getElementById("lbPrev").addEventListener("click", () => showShot(current - 1));
 document.getElementById("lbNext").addEventListener("click", () => showShot(current + 1));

@@ -33,6 +33,7 @@
       <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8ZM14 3v5h5M9 13h6M9 17h6"/></symbol>
       <symbol id="i-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M3 9h18M9 21V9"/></symbol>
       <symbol id="i-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></symbol>
+      <symbol id="i-cards" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><circle cx="8" cy="11" r="1.8"/><path d="M5.5 15.5c.6-1.4 1.5-2 2.5-2s1.9.6 2.5 2M13.5 10h5M13.5 13.5h3.5"/></symbol>
       <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
       <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.5L3 21l1.6-5.3A8.5 8.5 0 1 1 21 12Z"/></symbol>
     </defs>
@@ -45,10 +46,11 @@
       </a>
       <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav"><svg><use href="#i-menu"/></svg></button>
       <nav id="mainNav" aria-label="Main">
-        <a href="#projects">Projects</a>
-        <a href="#my-work">My work</a>
         <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#my-work">Gallery</a>
         <a href="#design">Posters &amp; reports</a>
+        <a href="#design-work">Design work</a>
         <a href="#classes">Classes</a>
         <a href="#about">About</a>
         <a class="nav-cta" href="#contact">Contact us</a>
@@ -65,8 +67,8 @@
           <h1>Turn your ideas into <em>working projects.</em></h1>
           <p class="hero-lead">Practical engineering support for university projects, prototypes and learners, from the first circuit to a tested working model.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore projects <svg><use href="#i-arrow"/></svg></a>
-            <a class="button button-secondary" href="#contact">Discuss your idea</a>
+            <a class="button button-primary" href="#services">See my services <svg><use href="#i-arrow"/></svg></a>
+            <a class="button button-secondary" href="#projects">Explore projects</a>
           </div>
           <div class="hero-meta">
             <span class="pill"><i></i>Project development</span>
@@ -79,7 +81,7 @@
         <div class="hero-visual" aria-hidden="false">
           <div class="ph ph-a"><img src="images/projects/project-04.jpg" alt="Smart home automation scale model" fetchpriority="high"></div>
           <div class="ph ph-b"><img src="images/projects/project-02.jpg" alt="Four-wheel Bluetooth car controlled from a phone app"></div>
-          <div class="ph ph-c"><img src="images/projects/project-03.jpg" alt="Smart shopping cart prototype at an exhibition"></div>
+          <div class="ph ph-c"><img src="images/projects/project-03.jpg" alt="Smart shopping cart prototype"></div>
           <div class="hero-badge"><span>✓</span><div><b>Accredited</b><small>Electrical engineer</small></div></div>
           <div class="float-tag ft-1"><b>01</b>Design</div>
           <div class="float-tag ft-2"><b>02</b>Build</div>
@@ -88,14 +90,49 @@
       </div>
     </section>
 
-    <!-- CAPABILITY STRIP -->
-    <section class="strip">
+    <!-- SERVICES -->
+    <section class="section services-main" id="services">
       <div class="wrap">
-        <div class="strip-card reveal">
-          <div class="strip-item"><span class="ico t-sky"><svg><use href="#i-chip"/></svg></span><div><strong>Project development</strong><span>Idea to prototype</span></div></div>
-          <div class="strip-item"><span class="ico t-lav"><svg><use href="#i-book"/></svg></span><div><strong>One-on-one learning</strong><span>Python &amp; robotics classes</span></div></div>
-          <div class="strip-item"><span class="ico t-mint"><svg><use href="#i-file"/></svg></span><div><strong>Guidance &amp; documentation</strong><span>Reports and diagrams</span></div></div>
-          <div class="strip-item"><span class="ico t-peach"><svg><use href="#i-layout"/></svg></span><div><strong>Design support</strong><span>Posters and presentations</span></div></div>
+        <div class="svc-head reveal">
+          <div class="eyebrow">What I offer</div>
+          <h2>Everything your project needs, <em>from circuit to presentation.</em></h2>
+          <p>Engineering and design support from one accredited electrical engineer. Pick one service or combine them, whatever your project needs.</p>
+        </div>
+        <div class="svc-grid">
+          <article class="svc t-sky reveal">
+            <div class="svc-top"><span class="svc-ico"><svg><use href="#i-chip"/></svg></span><span class="svc-num">01</span></div>
+            <h3>Project development</h3><p>Microcontroller, IoT and robotics projects, built from your idea to a working prototype.</p><ul><li>Circuit and hardware build</li><li>Coding and sensor integration</li><li>Testing and demo support</li></ul>
+            <a class="text-link" href="#projects">See project ideas <svg><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="svc t-lav reveal">
+            <div class="svc-top"><span class="svc-ico"><svg><use href="#i-book"/></svg></span><span class="svc-num">02</span></div>
+            <h3>One-on-one classes</h3><p>Live online lessons in the evening and at night, from 1 to 5 days a week.</p><ul><li>Python and robotics for beginners</li><li>Arduino and microcontrollers</li><li>Scratch for young learners</li></ul>
+            <a class="text-link" href="#classes">View class details <svg><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="svc t-mint reveal">
+            <div class="svc-top"><span class="svc-ico"><svg><use href="#i-bulb"/></svg></span><span class="svc-num">03</span></div>
+            <h3>Guidance and circuit support</h3><p>Choose the right project, pick components and fix what is not working.</p><ul><li>Project selection and feasibility</li><li>Circuit design and Proteus simulation</li><li>Debugging and explanation</li></ul>
+            <a class="text-link request-link" href="#contact" data-project="Project guidance and circuit support">Ask for guidance <svg><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="svc t-peach reveal">
+            <div class="svc-top"><span class="svc-ico"><svg><use href="#i-file"/></svg></span><span class="svc-num">04</span></div>
+            <h3>Reports and documentation</h3><p>Clear technical documents that are well structured and ready to submit.</p><ul><li>FYP, lab and project reports</li><li>Block, circuit and wiring diagrams</li><li>Flowcharts and system descriptions</li></ul>
+            <a class="text-link" href="#design">See what is included <svg><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="svc t-butter reveal">
+            <div class="svc-top"><span class="svc-ico"><svg><use href="#i-layout"/></svg></span><span class="svc-num">05</span></div>
+            <h3>Posters, standees and slides</h3><p>Display material that explains your project clearly at a glance.</p><ul><li>FYP and exhibition posters</li><li>Roll-up standees and banners</li><li>Viva and defence slides</li></ul>
+            <a class="text-link" href="#design">See design services <svg><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="svc t-rose reveal">
+            <div class="svc-top"><span class="svc-ico"><svg><use href="#i-cards"/></svg></span><span class="svc-num">06</span></div>
+            <h3>Brochures, cards and labels</h3><p>Printed pieces designed around your brand, event or occasion.</p><ul><li>Tri-fold brochures and flyers</li><li>Business and greeting cards</li><li>Labels and stickers</li></ul>
+            <a class="text-link" href="#design-work">See my design work <svg><use href="#i-arrow"/></svg></a>
+          </article>
+        </div>
+        <div class="svc-cta reveal">
+          <div><b>Not sure which service you need?</b><span>Tell me about your idea and I will suggest the best way to start.</span></div>
+          <div class="svc-cta-btns"><a class="button button-primary" href="#contact">Contact us <svg><use href="#i-arrow"/></svg></a><a class="button button-secondary" href="https://wa.me/923144237767" target="_blank" rel="noopener">WhatsApp</a></div>
         </div>
       </div>
     </section>
@@ -118,60 +155,60 @@
 
         <div class="project-grid" id="projectGrid">
           <article class="project-card" data-category="automation">
-            <div class="project-top t-lav"><span class="big-ico"><svg><use href="#i-house"/></svg></span><span class="glyph" aria-hidden="true">💡</span><span class="num">01</span></div>
+            <div class="project-top t-lav"><span class="big-ico pic"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="t" d="M22 44L48 22L74 44V78H22Z"/><path d="M14 47L48 18L82 47"/><rect class="w" x="28" y="52" width="12" height="12" rx="2"/><path d="M34 52V64M28 58H40"/><path class="w" d="M52 78V62Q52 58 56 58H60Q64 58 64 62V78"/><path d="M66 20Q76 12 86 20M70 25Q76 20 82 25"/><circle class="s" cx="76" cy="30" r="2.2"/></svg></span><span class="num">01</span></div>
             <div class="project-info"><div class="project-cat" style="color:var(--lav-d)">Automation</div><h3>Smart Home Automation</h3><p>Control lights and appliances using a mobile interface, Wi-Fi and relay modules.</p><p class="quip">Because walking to the switch is so last decade.</p><div class="tags"><span>ESP32</span><span>Relays</span><span>Wi-Fi</span></div><a class="text-link request-link" href="#contact" data-project="Smart Home Automation">Discuss this project <svg><use href="#i-arrow"/></svg></a></div>
           </article>
           <article class="project-card" data-category="iot">
-            <div class="project-top t-mint"><span class="big-ico"><svg><use href="#i-wifi"/></svg></span><span class="glyph" aria-hidden="true">🌱</span><span class="num">02</span></div>
+            <div class="project-top t-mint"><span class="big-ico pic"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="t" d="M30 60H66L62 84H34Z"/><path d="M48 60V40"/><path class="t" d="M48 48C36 48 31 38 33 28C45 28 51 37 48 48Z"/><path class="t" d="M48 40C58 40 64 32 62 22C52 22 46 30 48 40Z"/><path class="s" d="M17 24C17 24 11 31 11 35a6 6 0 0 0 12 0C23 31 17 24 17 24Z"/><path class="s" d="M82 50C82 50 77 56 77 59a5 5 0 0 0 10 0C87 56 82 50 82 50Z"/><path d="M16 84H80" opacity=".4"/></svg></span><span class="num">02</span></div>
             <div class="project-info"><div class="project-cat" style="color:var(--mint-d)">IoT &amp; monitoring</div><h3>Automatic Plant Irrigation</h3><p>Monitor soil moisture and operate a water pump when plants need watering.</p><p class="quip">Your plants will never text “we need to talk” again.</p><div class="tags"><span>Soil sensor</span><span>Pump</span><span>Arduino</span></div><a class="text-link request-link" href="#contact" data-project="Automatic Plant Irrigation">Discuss this project <svg><use href="#i-arrow"/></svg></a></div>
           </article>
           <article class="project-card" data-category="robotics">
-            <div class="project-top t-sky"><span class="big-ico"><svg><use href="#i-robot"/></svg></span><span class="glyph" aria-hidden="true">🛤️</span><span class="num">03</span></div>
+            <div class="project-top t-sky"><span class="big-ico pic"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 82C30 82 28 50 50 50S72 20 90 18" stroke-width="8" opacity=".2"/><path d="M8 82C30 82 28 50 50 50S72 20 90 18" stroke-width="2" stroke-dasharray="1 7" /><g transform="translate(50 46) rotate(-24) scale(1.3)"><rect class="w" x="-17" y="-10" width="34" height="20" rx="6"/><rect class="s" x="-12" y="-15" width="9" height="6" rx="2"/><rect class="s" x="4" y="-15" width="9" height="6" rx="2"/><rect class="s" x="-12" y="9" width="9" height="6" rx="2"/><rect class="s" x="4" y="9" width="9" height="6" rx="2"/><circle class="s" cx="13" cy="-4" r="2"/><circle class="s" cx="13" cy="4" r="2"/></g></svg></span><span class="num">03</span></div>
             <div class="project-info"><div class="project-cat" style="color:var(--sky-d)">Robotics</div><h3>Line Following Robot</h3><p>Build a robot that detects and follows a track using infrared sensors.</p><p class="quip">Stays on track, unlike most group projects.</p><div class="tags"><span>IR sensors</span><span>Motor driver</span><span>Arduino</span></div><a class="text-link request-link" href="#contact" data-project="Line Following Robot">Discuss this project <svg><use href="#i-arrow"/></svg></a></div>
           </article>
           <article class="project-card" data-category="robotics">
-            <div class="project-top t-sky"><span class="big-ico"><svg><use href="#i-robot"/></svg></span><span class="glyph" aria-hidden="true">🚧</span><span class="num">04</span></div>
+            <div class="project-top t-sky"><span class="big-ico pic"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="t" d="M6 68V58Q6 52 12 52H24L31 41H46L52 52H58Q62 52 62 58V68Z"/><circle class="w" cx="20" cy="69" r="7"/><circle class="w" cx="48" cy="69" r="7"/><path d="M67 54q5 6 0 12M72 49q9 11 0 22"/><rect class="t" x="82" y="42" width="9" height="32" rx="2"/><path d="M82 56L91 50M82 68L91 62"/><path d="M4 79H92" opacity=".35"/></svg></span><span class="num">04</span></div>
             <div class="project-info"><div class="project-cat" style="color:var(--sky-d)">Robotics</div><h3>Obstacle Avoiding Car</h3><p>Detect nearby objects and choose a clear direction using distance sensing.</p><p class="quip">Sees a wall. Chooses peace.</p><div class="tags"><span>Ultrasonic</span><span>Motors</span><span>Arduino</span></div><a class="text-link request-link" href="#contact" data-project="Obstacle Avoiding Car">Discuss this project <svg><use href="#i-arrow"/></svg></a></div>
           </article>
           <article class="project-card" data-category="robotics">
-            <div class="project-top t-sky"><span class="big-ico"><svg><use href="#i-robot"/></svg></span><span class="glyph" aria-hidden="true">🦾</span><span class="num">05</span></div>
+            <div class="project-top t-sky"><span class="big-ico pic"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="t" x="18" y="76" width="46" height="9" rx="3"/><path d="M42 70L32 40" stroke-width="11"/><path d="M42 70L32 40" stroke-width="5" stroke="#fff"/><path d="M32 40L60 27" stroke-width="11"/><path d="M32 40L60 27" stroke-width="5" stroke="#fff"/><circle class="w" cx="42" cy="70" r="7"/><circle class="w" cx="32" cy="40" r="6"/><circle class="s" cx="32" cy="40" r="2"/><path d="M62 21L77 14M62 33L77 41"/></svg></span><span class="num">05</span></div>
             <div class="project-info"><div class="project-cat" style="color:var(--sky-d)">Robotics</div><h3>Servo-Based Robotic Arm</h3><p>Control a multi-joint arm for object movement and pick-and-place demonstrations.</p><p class="quip">Picks, places and steals the show on demo day.</p><div class="tags"><span>Servo motors</span><span>Joystick</span><span>Arduino</span></div><a class="text-link request-link" href="#contact" data-project="Servo-Based Robotic Arm">Discuss this project <svg><use href="#i-arrow"/></svg></a></div>
           </article>
           <article class="project-card" data-category="iot">
-            <div class="project-top t-mint"><span class="big-ico"><svg><use href="#i-wifi"/></svg></span><span class="glyph" aria-hidden="true">🍅</span><span class="num">06</span></div>
+            <div class="project-top t-mint"><span class="big-ico pic"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="t" d="M12 82V46L48 18L84 46V82Z"/><path d="M30 32V82M66 32V82M12 62H84"/><path d="M48 82V68"/><path class="w" d="M48 74C40 74 37 68 38 64C45 64 49 68 48 74Z"/><path class="w" d="M48 70C56 70 59 64 58 60C51 60 47 64 48 70Z"/><circle class="s" cx="86" cy="14" r="5"/></svg></span><span class="num">06</span></div>
             <div class="project-info"><div class="project-cat" style="color:var(--mint-d)">IoT &amp; monitoring</div><h3>IoT Smart Greenhouse</h3><p>Track temperature, humidity and soil conditions through an online dashboard.</p><p class="quip">A weather forecast, just for your tomatoes.</p><div class="tags"><span>ESP32</span><span>DHT sensor</span><span>Dashboard</span></div><a class="text-link request-link" href="#contact" data-project="IoT Smart Greenhouse">Discuss this project <svg><use href="#i-arrow"/></svg></a></div>
           </article>
           <article class="project-card" data-category="automation">
-            <div class="project-top t-lav"><span class="big-ico"><svg><use href="#i-house"/></svg></span><span class="glyph" aria-hidden="true">🅿️</span><span class="num">07</span></div>
+            <div class="project-top t-lav"><span class="big-ico pic"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="t" x="12" y="12" width="46" height="46" rx="10"/><path d="M28 48V24H38a9 9 0 0 1 0 18H28"/><path class="w" d="M38 84V76Q38 70 44 70H76Q82 70 82 76V84Z"/><path class="w" d="M46 70L51 60H69L74 70"/><circle class="s" cx="49" cy="86" r="5"/><circle class="s" cx="71" cy="86" r="5"/><path d="M66 36H86M66 28H86" opacity=".35"/></svg></span><span class="num">07</span></div>
             <div class="project-info"><div class="project-cat" style="color:var(--lav-d)">Automation</div><h3>Smart Parking System</h3><p>Detect occupied parking spaces and show availability on a display or dashboard.</p><p class="quip">Finally, a spot you didn’t have to fight for.</p><div class="tags"><span>IR / Ultrasonic</span><span>LCD</span><span>Arduino</span></div><a class="text-link request-link" href="#contact" data-project="Smart Parking System">Discuss this project <svg><use href="#i-arrow"/></svg></a></div>
           </article>
           <article class="project-card" data-category="embedded">
-            <div class="project-top t-peach"><span class="big-ico"><svg><use href="#i-chip"/></svg></span><span class="glyph" aria-hidden="true">🪪</span><span class="num">08</span></div>
+            <div class="project-top t-peach"><span class="big-ico pic"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(-8 38 52)"><rect class="t" x="12" y="30" width="52" height="36" rx="7"/><rect class="w" x="22" y="39" width="13" height="11" rx="2"/><path d="M42 42H56M42 51H52"/></g><path d="M72 32q5 6 0 12M78 27q9 11 0 22M84 22q13 16 0 32" opacity=".9"/><circle class="s" cx="68" cy="76" r="11"/><path d="M62.5 76l4 4 7.5-8.5" stroke="#fff"/></svg></span><span class="num">08</span></div>
             <div class="project-info"><div class="project-cat" style="color:var(--peach-d)">Embedded systems</div><h3>RFID Access &amp; Attendance</h3><p>Identify registered cards for access control or classroom attendance logging.</p><p class="quip">Proxy attendance? Not on this card’s watch.</p><div class="tags"><span>RFID RC522</span><span>LCD</span><span>Arduino</span></div><a class="text-link request-link" href="#contact" data-project="RFID Access and Attendance System">Discuss this project <svg><use href="#i-arrow"/></svg></a></div>
           </article>
           <article class="project-card" data-category="iot">
-            <div class="project-top t-mint"><span class="big-ico"><svg><use href="#i-wifi"/></svg></span><span class="glyph" aria-hidden="true">⚡</span><span class="num">09</span></div>
+            <div class="project-top t-mint"><span class="big-ico pic"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="t" x="10" y="56" width="11" height="26" rx="3"/><rect class="t" x="25" y="44" width="11" height="38" rx="3"/><rect class="t" x="40" y="32" width="11" height="50" rx="3"/><path class="s" d="M71 12L56 48H69L62 82L86 40H72L82 12Z"/><path d="M8 85H90" opacity=".35"/></svg></span><span class="num">09</span></div>
             <div class="project-info"><div class="project-cat" style="color:var(--mint-d)">IoT &amp; monitoring</div><h3>IoT Energy Monitoring</h3><p>Collect electrical readings and visualise consumption through a dashboard.</p><p class="quip">Finds the appliance quietly eating your bill.</p><div class="tags"><span>ESP32</span><span>Energy meter</span><span>IoT</span></div><a class="text-link request-link" href="#contact" data-project="IoT Energy Monitoring">Discuss this project <svg><use href="#i-arrow"/></svg></a></div>
           </article>
           <article class="project-card" data-category="embedded">
-            <div class="project-top t-peach"><span class="big-ico"><svg><use href="#i-chip"/></svg></span><span class="glyph" aria-hidden="true">💧</span><span class="num">10</span></div>
+            <div class="project-top t-peach"><span class="big-ico pic"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="w" d="M20 26V72a28 9 0 0 0 56 0V26"/><path class="t" d="M20 52Q34 46 48 52T76 52V72a28 9 0 0 1-56 0Z"/><ellipse class="w" cx="48" cy="26" rx="28" ry="9"/><path d="M86 30V70M82 35l4-6 4 6M82 65l4 6 4-6"/><path d="M30 84v6M66 84v6" opacity=".6"/></svg></span><span class="num">10</span></div>
             <div class="project-info"><div class="project-cat" style="color:var(--peach-d)">Embedded systems</div><h3>Water Tank Level Controller</h3><p>Measure tank level and automate pump switching with safety thresholds.</p><p class="quip">No more overflowing tanks and 6 a.m. surprises.</p><div class="tags"><span>Ultrasonic</span><span>Relay</span><span>Arduino</span></div><a class="text-link request-link" href="#contact" data-project="Water Tank Level Controller">Discuss this project <svg><use href="#i-arrow"/></svg></a></div>
           </article>
           <article class="project-card" data-category="robotics">
-            <div class="project-top t-sky"><span class="big-ico"><svg><use href="#i-robot"/></svg></span><span class="glyph" aria-hidden="true">🎮</span><span class="num">11</span></div>
+            <div class="project-top t-sky"><span class="big-ico pic"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="t" x="8" y="20" width="28" height="50" rx="6"/><path d="M17 36L29 48L23 54V30L29 36L17 48" stroke-width="2.6"/><path d="M42 36q7 9 0 18M48 30q11 15 0 30" opacity=".9"/><rect class="w" x="56" y="48" width="32" height="18" rx="6"/><rect class="s" x="62" y="42" width="10" height="6" rx="2"/><circle class="w" cx="65" cy="70" r="6.5"/><circle class="w" cx="80" cy="70" r="6.5"/><circle class="s" cx="82" cy="57" r="2.4"/></svg></span><span class="num">11</span></div>
             <div class="project-info"><div class="project-cat" style="color:var(--sky-d)">Robotics</div><h3>Bluetooth Controlled Robot</h3><p>Drive a two-wheel robot wirelessly from a smartphone interface.</p><p class="quip">A remote-control car, except you built it.</p><div class="tags"><span>HC-05</span><span>Motor driver</span><span>Arduino</span></div><a class="text-link request-link" href="#contact" data-project="Bluetooth Controlled Robot">Discuss this project <svg><use href="#i-arrow"/></svg></a></div>
           </article>
           <article class="project-card" data-category="embedded">
-            <div class="project-top t-peach"><span class="big-ico"><svg><use href="#i-chip"/></svg></span><span class="glyph" aria-hidden="true">🌫️</span><span class="num">12</span></div>
+            <div class="project-top t-peach"><span class="big-ico pic"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="t" d="M26 56a14 14 0 0 1 3-27a18 18 0 0 1 34 4a12 12 0 0 1 3 23Z"/><path d="M12 70H58a6 6 0 1 0-6-6"/><path d="M26 82H72a6 6 0 1 1-6 6"/><circle class="s" cx="80" cy="30" r="2.6"/><circle class="s" cx="88" cy="42" r="2"/><circle class="s" cx="78" cy="50" r="2"/></svg></span><span class="num">12</span></div>
             <div class="project-info"><div class="project-cat" style="color:var(--peach-d)">Embedded systems</div><h3>Air Quality Monitor</h3><p>Measure selected air-quality indicators and display sensor readings.</p><p class="quip">Knows when the room needs a window.</p><div class="tags"><span>Gas sensor</span><span>OLED / LCD</span><span>ESP32</span></div><a class="text-link request-link" href="#contact" data-project="Air Quality Monitor">Discuss this project <svg><use href="#i-arrow"/></svg></a></div>
           </article>
 
           <article class="project-card" data-category="embedded">
-            <div class="project-top t-butter"><span class="big-ico"><svg><use href="#i-chip"/></svg></span><span class="glyph" aria-hidden="true">🛒</span><span class="num">13</span></div>
+            <div class="project-top t-butter"><span class="big-ico pic"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="t" d="M26 36H82L74 64H33Z"/><path d="M8 22H22L33 64H74"/><path d="M45 36L47 64M57 36V64M69 36L66 64" opacity=".6"/><circle class="w" cx="40" cy="76" r="6"/><circle class="w" cx="68" cy="76" r="6"/><path d="M62 24q5 5 0 10M68 18q9 11 0 22" /><circle class="s" cx="54" cy="29" r="0"/></svg></span><span class="num">13</span></div>
             <div class="project-info"><div class="project-cat" style="color:var(--butter-d)">Embedded systems</div><h3>RFID Smart Shopping Cart</h3><p>Items are detected as they are dropped in, billed automatically on an LCD and tracked through a web dashboard, with no checkout queue.</p><p class="quip">Skip the checkout queue. The cart does the maths.</p><div class="tags"><span>RFID reader</span><span>LCD</span><span>ESP32</span><span>Dashboard</span></div><a class="text-link request-link" href="#contact" data-project="RFID Smart Shopping Cart">Discuss this project <svg><use href="#i-arrow"/></svg></a></div>
           </article>
           <article class="project-card" data-category="embedded">
-            <div class="project-top t-rose"><span class="big-ico"><svg><use href="#i-chip"/></svg></span><span class="glyph" aria-hidden="true">🔢</span><span class="num">14</span></div>
+            <div class="project-top t-rose"><span class="big-ico pic"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="t" x="8" y="22" width="80" height="50" rx="9"/><rect class="w" x="14" y="28" width="68" height="38" rx="5"/><path d="M22 32L34 32" opacity=".14" stroke-width="3.4"/><path d="M36 35L36 45" stroke-width="3.4"/><path d="M36 50L36 60" stroke-width="3.4"/><path d="M22 63L34 63" opacity=".14" stroke-width="3.4"/><path d="M20 50L20 60" opacity=".14" stroke-width="3.4"/><path d="M20 35L20 45" opacity=".14" stroke-width="3.4"/><path d="M22 47.5L34 47.5" opacity=".14" stroke-width="3.4"/><path d="M44 32L56 32" stroke-width="3.4"/><path d="M58 35L58 45" stroke-width="3.4"/><path d="M58 50L58 60" opacity=".14" stroke-width="3.4"/><path d="M44 63L56 63" stroke-width="3.4"/><path d="M42 50L42 60" stroke-width="3.4"/><path d="M42 35L42 45" opacity=".14" stroke-width="3.4"/><path d="M44 47.5L56 47.5" stroke-width="3.4"/><path d="M66 32L78 32" stroke-width="3.4"/><path d="M80 35L80 45" stroke-width="3.4"/><path d="M80 50L80 60" stroke-width="3.4"/><path d="M66 63L78 63" stroke-width="3.4"/><path d="M64 50L64 60" opacity=".14" stroke-width="3.4"/><path d="M64 35L64 45" opacity=".14" stroke-width="3.4"/><path d="M66 47.5L78 47.5" stroke-width="3.4"/><circle class="s" cx="34" cy="84" r="4"/><circle class="s" cx="62" cy="84" r="4"/></svg></span><span class="num">14</span></div>
             <div class="project-info"><div class="project-cat" style="color:var(--rose-d)">Embedded systems</div><h3>Digital Counter &amp; Display</h3><p>Count events with sensors or buttons and show the value on seven-segment or LCD displays.</p><p class="quip">Counts so you don’t have to.</p><div class="tags"><span>7-segment</span><span>Sensors</span><span>Arduino</span></div><a class="text-link request-link" href="#contact" data-project="Digital Counter and Display">Discuss this project <svg><use href="#i-arrow"/></svg></a></div>
           </article>
         </div>
@@ -186,34 +223,16 @@
           <div><div class="eyebrow">Built &amp; designed by MicroTech</div><h2>My <em>project gallery.</em></h2></div>
           <p>Selected prototypes and practical builds from the workbench. Tap any photo to view it larger.</p>
         </div>
-        <div class="gallery" id="gallery">
+        <div class="gallery" id="gallery" data-lbgroup>
           <button class="shot" type="button" style="--ar:1.33"><figure style="margin:0"><img src="images/projects/project-04.jpg" alt="Smart home automation scale model" loading="lazy"><figcaption><b>Smart Home Automation</b><span>Scale model</span></figcaption></figure></button>
-          <button class="shot" type="button" style="--ar:1.33"><figure style="margin:0"><img src="images/projects/project-03.jpg" alt="RFID-based smart shopping cart shown at an exhibition" loading="lazy"><figcaption><b>RFID Smart Shopping Cart</b><span>RFID auto-billing · Exhibition</span></figcaption></figure></button>
+          <button class="shot" type="button" style="--ar:1.33"><figure style="margin:0"><img src="images/projects/project-03.jpg" alt="RFID-based smart shopping cart prototype" loading="lazy"><figcaption><b>Swift Cart: RFID Smart Cart</b><span>RFID auto-billing · Demo</span></figcaption></figure></button>
           <button class="shot" type="button" style="--ar:0.75"><figure style="margin:0"><img src="images/projects/project-08.jpg" alt="Arduino line following car with motor driver and wiring" loading="lazy"><figcaption><b>Line Following Car</b><span>Arduino · Robotics</span></figcaption></figure></button>
-          <button class="shot" type="button" style="--ar:0.75"><figure style="margin:0"><img src="images/projects/project-05.jpg" alt="RFID cart prototype with LCD billing display and reader module" loading="lazy"><figcaption><b>RFID Cart: LCD Billing Unit</b><span>Embedded system</span></figcaption></figure></button>
+          <button class="shot" type="button" style="--ar:0.75"><figure style="margin:0"><img src="images/projects/project-05.jpg" alt="RFID cart prototype with LCD billing display and reader module" loading="lazy"><figcaption><b>Swift Cart: LCD Billing Unit</b><span>Embedded system</span></figcaption></figure></button>
           <span class="gallery-break" aria-hidden="true"></span>
           <button class="shot" type="button" style="--ar:0.75"><figure style="margin:0"><img src="images/projects/project-02.jpg" alt="Four-wheel Bluetooth car controlled from a phone app" loading="lazy"><figcaption><b>Bluetooth App-Controlled Car</b><span>4WD · Phone app</span></figcaption></figure></button>
           <button class="shot" type="button" style="--ar:0.56"><figure style="margin:0"><img src="images/projects/project-06.jpg" alt="Smart irrigation system demonstration model with potted plants" loading="lazy"><figcaption><b>Smart Irrigation System</b><span>IoT · Automation</span></figcaption></figure></button>
           <button class="shot" type="button" style="--ar:0.7"><figure style="margin:0"><img src="images/projects/project-07.jpg" alt="Arduino breadboard prototype driving a seven-segment display" loading="lazy"><figcaption><b>Breadboard Prototype</b><span>Circuit testing</span></figcaption></figure></button>
-          <button class="shot" type="button" style="--ar:1.33"><figure style="margin:0"><img src="images/projects/project-01.jpg" alt="Wooden frame built for the RFID smart cart" loading="lazy"><figcaption><b>RFID Cart: Frame Build</b><span>Mechanical build</span></figcaption></figure></button>
-        </div>
-      </div>
-    </section>
-
-    <!-- SERVICES -->
-    <section class="section" id="services">
-      <div class="wrap">
-        <div class="heading reveal">
-          <div><div class="eyebrow">How we can help</div><h2>More than just <em>building projects.</em></h2></div>
-          <p>Choose the level of support you need: a complete prototype, help with a specific part, or clear guidance to move forward.</p>
-        </div>
-        <div class="service-grid">
-          <article class="service-card t-sky reveal"><div class="ico"><svg><use href="#i-chip"/></svg></div><h3>Project development</h3><p>Microcontroller-based prototypes, circuit implementation, sensor integration, coding and hardware testing.</p><a href="#contact" class="text-link request-link" data-project="Project development">Request this service <svg><use href="#i-arrow"/></svg></a></article>
-          <article class="service-card t-lav reveal"><div class="ico"><svg><use href="#i-book"/></svg></div><h3>One-on-one classes</h3><p>Individual Python and beginner-to-intermediate robotics lessons, paced around the learner's goals.</p><a href="#classes" class="text-link">Explore classes <svg><use href="#i-arrow"/></svg></a></article>
-          <article class="service-card t-mint reveal"><div class="ico"><svg><use href="#i-bulb"/></svg></div><h3>Project guidance</h3><p>Help with project selection, feasibility, component selection, coding concepts, debugging and explaining how a project works.</p><a href="#contact" class="text-link request-link" data-project="Project guidance">Request guidance <svg><use href="#i-arrow"/></svg></a></article>
-          <article class="service-card t-peach reveal"><div class="ico"><svg><use href="#i-file"/></svg></div><h3>Technical documentation</h3><p>Project reports and supporting documentation, including block diagrams, circuit diagrams, flowcharts, wiring diagrams and system descriptions.</p><a href="#contact" class="text-link request-link" data-project="Technical documentation and diagrams">Request documentation <svg><use href="#i-arrow"/></svg></a></article>
-          <article class="service-card t-butter reveal"><div class="ico"><svg><use href="#i-layout"/></svg></div><h3>Poster &amp; presentation design</h3><p>Academic project posters, exhibition posters, technical presentation slides and clean visual layouts for project demonstrations.</p><a href="#contact" class="text-link request-link" data-project="Poster and presentation design">Request design work <svg><use href="#i-arrow"/></svg></a></article>
-          <article class="service-card t-rose reveal"><div class="ico"><svg><use href="#i-pulse"/></svg></div><h3>Circuit &amp; simulation support</h3><p>Support with circuit planning, Proteus simulations, component interfacing and practical troubleshooting.</p><a href="#contact" class="text-link request-link" data-project="Circuit design and simulation support">Request support <svg><use href="#i-arrow"/></svg></a></article>
+          <button class="shot" type="button" style="--ar:1.33"><figure style="margin:0"><img src="images/projects/project-01.jpg" alt="Wooden frame built for the RFID smart cart" loading="lazy"><figcaption><b>Swift Cart: Frame Build</b><span>Mechanical build</span></figcaption></figure></button>
         </div>
       </div>
     </section>
@@ -241,6 +260,47 @@
             <li class="t-mint"><span class="fi" aria-hidden="true">🔁</span><small>Step 3</small><b>Review and revise</b><p>Send your changes and edits continue until you are happy with it.</p></li>
             <li class="t-peach"><span class="fi" aria-hidden="true">📄</span><small>Step 4</small><b>Final files</b><p>A print-ready PDF plus the editable file, so you can reuse it later.</p></li>
           </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESIGN WORK -->
+    <section class="section design-work" id="design-work">
+      <div class="wrap">
+        <div class="heading reveal">
+          <div><div class="eyebrow">Design samples</div><h2>Printed pieces, <em>designed with care.</em></h2></div>
+          <p>A few examples of brochures, cards and labels. Tap any sample to view it larger.</p>
+        </div>
+        <div class="work-grid" data-lbgroup>
+          <article class="wk wk-wide t-lav reveal">
+            <div class="wk-head"><span class="wk-chip"><svg><use href="#i-layout"/></svg>Brochure</span><h3>Swift Cart tri-fold brochure</h3><p>A two-sided brochure covering the market need, the solution, how shopping works with the cart, business benefits and the story behind the project.</p><ul><li>Outside and inside layouts</li><li>Photos, icons and clear headings</li><li>Ready for print or sharing online</li></ul></div>
+            <div class="wk-art wk-pair">
+              <button class="zoom " type="button" data-title="Swift Cart brochure: outside" data-tag="Brochure"><img src="images/work/brochure-swift-cart-1.jpg" alt="Outside pages of the Swift Cart tri-fold brochure" loading="lazy"></button>
+              <button class="zoom " type="button" data-title="Swift Cart brochure: inside" data-tag="Brochure"><img src="images/work/brochure-swift-cart-2.jpg" alt="Inside pages of the Swift Cart tri-fold brochure" loading="lazy"></button>
+            </div>
+          </article>
+          <article class="wk wk-half t-mint reveal">
+            <div class="wk-head"><span class="wk-chip"><svg><use href="#i-cards"/></svg>Business cards</span><h3>Two-sided business card</h3><p>A clean card with logos, department and a contact strip. The name, title and contact details are hidden in this sample.</p></div>
+            <div class="wk-art wk-fan wk-fan-card">
+              <button class="zoom " type="button" data-title="Business card: front" data-tag="Business card"><img src="images/work/business-card-front.jpg" alt="Front of an academic business card" loading="lazy"></button>
+              <button class="zoom " type="button" data-title="Business card: back" data-tag="Business card"><img src="images/work/business-card-back.jpg" alt="Back of an academic business card" loading="lazy"></button>
+            </div>
+          </article>
+          <article class="wk wk-half t-peach reveal">
+            <div class="wk-head"><span class="wk-chip"><svg><use href="#i-pulse"/></svg>Greeting cards</span><h3>Illustrated congratulation cards</h3><p>Personalised cards with themed artwork, made for graduations and achievements. Names are hidden in these samples.</p></div>
+            <div class="wk-art wk-fan wk-fan-sq">
+              <button class="zoom " type="button" data-title="Congratulation card" data-tag="Greeting card"><img src="images/work/greeting-card-congratulations.jpg" alt="Illustrated congratulation card with a medical theme" loading="lazy"></button>
+              <button class="zoom " type="button" data-title="Doctor celebration card" data-tag="Greeting card"><img src="images/work/greeting-card-doctor.jpg" alt="Illustrated card celebrating a new doctor" loading="lazy"></button>
+            </div>
+          </article>
+          <article class="wk wk-half t-butter reveal">
+            <div class="wk-head"><span class="wk-chip"><svg><use href="#i-file"/></svg>Labels and stickers</span><h3>Themed component label</h3><p>A space-themed label with fields for component, value, amount and date, ideal for kits and storage boxes.</p></div>
+            <div class="wk-art wk-single"><button class="zoom " type="button" data-title="Space themed component label" data-tag="Label"><img src="images/work/label-space.jpg" alt="Space themed label with fields for component, value, amount and date" loading="lazy"></button></div>
+          </article>
+          <article class="wk wk-half wk-cta reveal">
+            <div><span class="wk-chip"><svg><use href="#i-bulb"/></svg>Something else?</span><h3>Have a design in mind?</h3><p>Tell me what you need, the occasion and the deadline. I will share ideas and the cost before starting.</p></div>
+            <div class="wk-cta-btns"><a class="button button-primary request-link" href="#contact" data-project="Custom design (brochure, card or label)">Request a design <svg><use href="#i-arrow"/></svg></a></div>
+          </article>
         </div>
       </div>
     </section>
@@ -303,6 +363,19 @@
             <div class="plan"><div class="plan-top"><b>5</b><span>days / week</span></div><h4>Intensive</h4><p>Fast track for deadlines, FYP work and exam prep.</p><a class="text-link request-link" href="#contact" data-service="Python / robotics classes" data-project="One-on-one classes: Intensive plan (5 days a week, evening/night)">Choose this plan <svg><use href="#i-arrow"/></svg></a></div>
             <div class="plan plan-custom"><div class="plan-top"><b>2·4</b><span>days / week</span></div><h4>Something in between</h4><p>2 or 4 days a week works too. Fees and your preferred timings are shared when you enquire.</p><a class="text-link request-link" href="#contact" data-service="Python / robotics classes" data-project="One-on-one classes: custom schedule, evening/night">Ask about timings <svg><use href="#i-arrow"/></svg></a></div>
           </div>
+                <div class="lesson-pack">
+          <div class="lp-copy">
+            <span class="wk-chip"><svg><use href="#i-book"/></svg>Sample lesson pack</span>
+            <h4>Scratch curriculum for young learners</h4>
+            <p>A 13-page, step-by-step pack covering the Scratch editor, sound, motion, events and variables, with an activity for every lesson (rocket animation, silly eyes, singing animation and more).</p>
+            <a class="button button-secondary" href="images/work/scratch-curriculum-sample.pdf" target="_blank" rel="noopener">Open sample PDF <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="lp-pages" aria-hidden="false">
+            <img src="images/work/scratch-p-01.jpg" alt="Scratch curriculum, page 1: what is Scratch" loading="lazy">
+            <img src="images/work/scratch-p-05.jpg" alt="Scratch curriculum, page 5: events and motion blocks" loading="lazy">
+            <img src="images/work/scratch-p-09.jpg" alt="Scratch curriculum, page 9: silly eyes lesson" loading="lazy">
+          </div>
+        </div>
         </div>
       </div>
     </section>

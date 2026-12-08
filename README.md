@@ -14,3 +14,5 @@ Static site: open `index.html` or upload the folder to any host (Netlify, GitHub
    (`index.html`, `styles.css`, `script.js`, `images/`) so that `index.html` sits at the top level of the repo.
 3. Commit. In Settings > Pages, set Source to "Deploy from a branch", branch `main`, folder `/ (root)`.
 4. Wait 1 to 2 minutes, then open your site address and refresh with Ctrl+F5.
+
+- `images/work/`: design samples (brochure, cards, label) and the Scratch lesson PDF. Replace a file with the same name to update a sample.
